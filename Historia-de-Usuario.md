@@ -25,7 +25,7 @@
 7.	En caso de omitir campos opcionales, el sistema debe permitir la creación de la guía sin errores.
 
 
-## Técnicas de pruebas
+# Técnicas de pruebas
 
 ### Partición de equivalencia
 
