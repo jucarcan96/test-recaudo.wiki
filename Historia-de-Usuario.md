@@ -27,7 +27,7 @@
 
 # Técnicas de pruebas
 
-### Partición de equivalencia
+## Partición de equivalencia
 
 Clase Valida:<br>
 1.	Referencia de recaudo sin exceder el límite de caracteres.
