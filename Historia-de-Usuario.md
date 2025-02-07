@@ -23,3 +23,13 @@
 6.	Si el valor a recaudar es exactamente $1 o $16'000.000, el sistema debe aceptar y guardar correctamente la guía.
 
 7.	En caso de omitir campos opcionales, el sistema debe permitir la creación de la guía sin errores.
+
+
+## Técnicas de pruebas
+
+### Partición de equivalencia
+
+Clase Valida:<br>
+1.	Referencia de recaudo sin exceder el límite de caracteres.
+2.	Campos obligatorios diligenciados.
+3.	Valor a recaudar = $500.000
