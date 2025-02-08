@@ -26,4 +26,4 @@ Escenarios Adicionales
 2.	Prueba con datos límite (ej. valor a recaudar en $16'000.000 o $1). 
 3.	Verificación de manejo de datos especiales (caracteres especiales en el campo "Referencia").
 
-<img src="https://coordinadora.com/wp-content/uploads/2023/03/logo-coordinadora.svg" width="20%">
+<img src="https://coordinadora.com/wp-content/uploads/2023/03/logo-coordinadora.svg" width="25%">
