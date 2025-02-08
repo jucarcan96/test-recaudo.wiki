@@ -17,7 +17,7 @@ _(Se utilizo la herramienta Postman para el testeo de la API)_
 
 * Con ese numero se consulta la guía en el siguiente endpoint: https://apiv2-test.coordinadora.com/guias/cm-guias-consultas-ms/guia/ <br>
 **Resultado:** correcta respuesta con la información del número de guía solicitando. Garantizando un correcto almacenamiento de los datos.<br>
-![Imagen5](https://github.com/user-attachments/assets/e91abda4-bb36-45d3-b5ab-b07404cd0732)
+![Imagen5](https://github.com/user-attachments/assets/f9741d52-0477-4807-93d8-8251d4bcf33c)
 
 | **CP2: Referencia excede el límite de caracteres**<br>|
 | ---------------------------------------- |
