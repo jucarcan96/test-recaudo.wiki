@@ -1,6 +1,9 @@
-Bienvenido a test-recaudo wiki!<br>
-Nombre: Juan Carlos Candelo Valencia<br>
-Fecha: 06 – Feb. – 2025<br>
+Bienvenido a **test-recaudo wiki!**<br>
+
+**Nombre: Juan Carlos Candelo Valencia**<br>
+**Fecha: 06/Feb/2025**<br>
+
+<img src="https://voyager.postman.com/illustration/postman-toolbox-api-platform-illustration.svg" width="30%"><br>
 
 
 # RETO TÉCNICO
